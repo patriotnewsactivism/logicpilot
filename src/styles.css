@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --color-bg: #12110e;
+  --color-surface: #1c1a16;
+  --color-raised: #26231c;
+  --color-fg: #f3eee4;
+  --color-muted: #a39888;
+  --color-line: #3c372e;
+  --color-accent: #e2a21a;
+  --color-accent-fg: #1c1506;
+  --color-clip: #e23d32;
+  --color-clip-fg: #1c0d0b;
+}
+
+@layer base {
+  html {
+    background: var(--color-bg);
+    color: var(--color-fg);
+    color-scheme: dark;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    min-height: 100vh;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled),
+  [role="switch"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+}
+
+.well {
+  background: var(--color-bg);
+  border: 1px solid var(--color-line);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--color-fg) 6%, transparent);
+}
+
+.meter-fill {
+  background: linear-gradient(
+    to top,
+    color-mix(in srgb, var(--color-fg) 55%, var(--color-bg)) 0%,
+    var(--color-fg) 58%,
+    var(--color-accent) 82%,
+    var(--color-clip) 100%
+  );
+}
+
+.fader-cap {
+  transition: bottom 180ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fader-cap {
+    transition: none;
+  }
+}

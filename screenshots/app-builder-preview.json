@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Fader Guard",
+      "hasCanvas": false,
+      "bodyTextLen": 1658,
+      "bodyTextHash": "9b39612b496d33ba84d8b069070d3eda3f61ff2fc84bb4ec9e0a8409529f7b03",
+      "bodyTextPrefix": "MASTER BUS Fader Guard Speak or type. It steers the master and r",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Fader Guard",
+      "hasCanvas": false,
+      "bodyTextLen": 1658,
+      "bodyTextHash": "9b39612b496d33ba84d8b069070d3eda3f61ff2fc84bb4ec9e0a8409529f7b03",
+      "bodyTextPrefix": "MASTER BUS Fader Guard Speak or type. It steers the master and r",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
